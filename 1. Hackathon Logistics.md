@@ -1,0 +1,1 @@
+This is where we can put location, what to bring, how to prepare, who to contact for dietary restrictions, ect.
