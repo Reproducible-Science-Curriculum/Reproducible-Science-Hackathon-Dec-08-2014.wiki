@@ -1,3 +1,4 @@
+# NB: this is a working draft
 
 # Day 1 - December 8th, 2014
 
