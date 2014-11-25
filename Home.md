@@ -6,3 +6,4 @@ Pages:
 4. [Lightning Talks](https://github.com/Reproducible-Science-Curriculum/Reproducible-Science-Hackathon-Dec-08-2014/wiki/4.-Lightning-Talks)
 
 
+[[Schedule for the workshop|Schedule]] (working draft)
