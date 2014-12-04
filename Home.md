@@ -1,6 +1,6 @@
 Pages:
 
-[Hackathon Logistics](https://github.com/Reproducible-Science-Curriculum/Reproducible-Science-Hackathon-Dec-08-2014/wiki/1.-Hackathon-Logistics)
+[Hackathon Logistics](https://github.com/Reproducible-Science-Curriculum/Reproducible-Science-Hackathon-Dec-08-2014/wiki/Hackathon-Logistics)
 
 [Participant list](https://github.com/Reproducible-Science-Curriculum/Reproducible-Science-Hackathon-Dec-08-2014/wiki/Participant-List)
 
