@@ -1,4 +1,4 @@
-**Note new hotel location!!!**
+**Updated Friday, December 5: New hotel location!!!**
 
 **Meeting Location**: [NESCent, National Evolutionary Synthesis Center](http://www.nescent.org/public_documents/WG_CM_Policy/WG_CM_Travel_Guidelines.pdf), 2024 W. Main St., Suite A200, Durham, NC
 
