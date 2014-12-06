@@ -1,4 +1,4 @@
-Here is the (most excellent!) list of participants. Folks are making introductions and adding links on the [Participant introductions](https://github.com/Reproducible-Science-Curriculum/Reproducible-Science-Hackathon-Dec-08-2014/wiki/2.-Participants) page.
+Here is the (most excellent!) list of participants. Folks are making introductions and adding links on the [Participant introductions](https://github.com/Reproducible-Science-Curriculum/Reproducible-Science-Hackathon-Dec-08-2014/wiki/Participants) page.
 
 * Carl Boettiger: UC Santa Cruz, rOpenSci
 * Karl Broman: University of Wisconsin - Madison
