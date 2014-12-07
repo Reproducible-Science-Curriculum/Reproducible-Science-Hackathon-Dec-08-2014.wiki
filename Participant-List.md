@@ -10,7 +10,7 @@ Here is the (most excellent!) list of participants. Folks are making introductio
 * Rich FitzJohn: Macquarie University
 * Kimberly Gilbert: University of British Columbia
 * Rayna Harris: The University of Texas at Austin
-* Hilmar Lapp: NESCent
+* Hilmar Lapp: NESCent and Duke University
 * Dan Leehr: NESCent
 * Darin London: Duke University
 * Paul Magwene: Duke University
