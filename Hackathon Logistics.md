@@ -4,6 +4,6 @@
 
 **Hotel**:  [Duke Tower Hotel](http://www.duketower.com/), 807 West Trinity Ave., Durham, NC 27701, Toll Free 866-385-3869
 
-**Transportation**: If we covered your transportation, your expanses to go from the airport to the hotel will be reimbursed. Be sure to keep your receipts.
+**Transportation**: If we covered your transportation, your expenses to go from the airport to the hotel will be reimbursed. Be sure to keep your receipts.
 
 **Travel Contact**: Karen Bloom, Karen@McLaurinTravel.com, 855-946-7747 or 919-772-9425
