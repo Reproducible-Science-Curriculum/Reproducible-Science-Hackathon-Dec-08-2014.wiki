@@ -5,7 +5,7 @@ https://etherpad.mozilla.org/trvtcWYAax
 
 Breakouts for Monday afternoon
 
-Group 2  
+Group 2
 https://etherpad.mozilla.org/zO2hohI502
 
 Group 3
