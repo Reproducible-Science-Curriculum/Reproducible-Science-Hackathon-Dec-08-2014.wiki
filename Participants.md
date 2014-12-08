@@ -45,9 +45,9 @@ I'm an Assistant Professor of the Practice at Duke University's Department of St
 
 **[Hilmar Lapp](http:/lappland.io)**, [@hlapp](http://github.com/hlapp)
 
-I am the Assistant Director for Informatics at [NESCent](http://nescent.org), and since its launch in July 2014 also the Director of Informatics at [Duke's Center for Genomic and Computational Biology](http://genome.duke.edu). I am interested in how informatics tools, resources, and approaches can be used to enable more and better science, in particular for the long tail of biological science. Much of my work centers around making scientific data, software, and knowledge more reusable and more interoperable, and around nurturing communities of practice to grow and sustain their informatics capacity.
+I am the Assistant Director for Informatics at [NESCent](http://nescent.org), and since its launch in July 2014 also the Director of Informatics at [Duke's Center for Genomic and Computational Biology](http://genome.duke.edu). I am interested in how informatics tools, resources, and approaches can be used to enable more and better science, in particular for the long tail of biological science. Much of my work centers around making scientific data, software, and knowledge more reusable and more interoperable, and around nurturing communities of practice to grow and sustain their informatics capacity. 
 
-Reproducible science and reusable research products go hand in hand, and promoting training in reproducible computational science is thus part of raising community capacity in informatics.  In particular for computation-reliant science, data and software that aren't reusable often also limit or prevent reproducing the science conducted with them.
+Reproducible science and reusable research products go hand in hand.  In particular for computation-reliant science, data and software that aren't reusable often also limit or prevent reproducing the science conducted with them. 
 
 **[Darin London](https://github.com/dmlond)**, @dmlond
 
