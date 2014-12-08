@@ -4,7 +4,7 @@ Below are suggestions for lightening talk topics and attendees that have experti
 
 ##Suggested Lightning Talks
 
-- knitR/slidify - Pat Schloss
+- knitR/slidify
 - Docker - Carl Boettiger
 - Galaxy - Dave
 - ipython notebooks -- Paul Magwene
