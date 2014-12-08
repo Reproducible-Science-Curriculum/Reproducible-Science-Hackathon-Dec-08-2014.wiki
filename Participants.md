@@ -43,6 +43,12 @@ I am a postdoc at Macquarie University (Sydney), working on theoretical evolutio
 
 I'm an Assistant Professor of the Practice at Duke University's Department of Statistical Science. Lately my work has been focused on statistics education as well as STEM education in general. I am also interested in integrating computation within all levels of the undergraduate statistics curriculum, with an emphasis on the usage of reproducible research methodologies and analysis of real and complex datasets. I advocate for teaching data analysis and programming in R using R Markdown, even to students who have no previous programming experience (see [useR 2014 poster](https://stat.duke.edu/~mc301/posters/user2014_reproduce_poster.pdf) for more info). Both my on campus and [Coursera](https://www.coursera.org/course/statistics) courses use this approach. I am also a fellow of the [OpenIntro](https://openintro.org) project.
 
+**[Hilmar Lapp](http:/lappland.io)**, [@hlapp](http://github.com/hlapp)
+
+I am the Assistant Director for Informatics at [NESCent](http://nescent.org), and since its launch in July 2014 also the Director of Informatics at [Duke's Center for Genomic and Computational Biology](http://genome.duke.edu). I am interested in how informatics tools, resources, and approaches can be used to enable more and better science, in particular for the long tail of biological science. Much of my work centers around making scientific data, software, and knowledge more reusable and more interoperable, and around nurturing communities of practice to grow and sustain their informatics capacity.
+
+Reproducible science and reusable research products go hand in hand, and promoting training in reproducible computational science is thus part of raising community capacity in informatics.  In particular for computation-reliant science, data and software that aren't reusable often also limit or prevent reproducing the science conducted with them.
+
 **[Darin London](https://github.com/dmlond)**, @dmlond
 
 I am a senior developer in the Office of Research Informatics Research Application Development Group within the Duke University School of Medicine.  In my previous position at the Institute for Genome Science and Policy, I developed some of the vestiges of infrastructure and systems that I think would be necessary to produce a reproducible and reusable analysis system.
