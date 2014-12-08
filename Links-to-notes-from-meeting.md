@@ -4,9 +4,7 @@ Etherpad
 https://etherpad.mozilla.org/trvtcWYAax
 
 Breakouts for Monday afternoon
+* Group 2: https://etherpad.mozilla.org/zO2hohI502
+* Group 3: https://etherpad.mozilla.org/vPGhZc6aBh
 
-Group 2
-https://etherpad.mozilla.org/zO2hohI502
-
-Group 3
-https://etherpad.mozilla.org/vPGhZc6aBh
+[Concept Map](https://coggle.it/diagram/548607a4d215ff3b06948849/0353189d659223de746d754b8d10bca50186a23b2c5bc183a7e195ea4efa2944)
