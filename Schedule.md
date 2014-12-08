@@ -2,7 +2,7 @@
 
 Time           |  Facilitator    | Activity
 ---------------|-----------------|-------
-9:00-9:30 am   |  Karen & Hilmar | Welcome & Presentation of the core goals of the meeting
+9:00-9:30 am   |  Karen & Hilmar | Welcome & Core goals of the meeting
 9:30-10:30 am  |  Matt           | Setting the stage and vision for the workshop (10 min talks followed by 5 min of questions/discussion) <ul><li>Matt Pennell & Rich FitzJohn -- Making your science reproducible</li><li>Karl Broman -- Lessons from teaching a semester long course on reproducible science</li><li>Mine Cetinkaya-Rundel -- Lessons from teaching a semester long course on reproducible science</li><li>Jenny Bryan -- Lessons from teaching a semester long course on reproducible science</li></ul>
 10:30-11:00 am | | **Coffee Break**
 11:00-12:00 pm | Karen | Introduction exercise -- Present your partner and her/his answer to the question: "If you could teach someone just two things to make their work reproducible, what would they be?"
