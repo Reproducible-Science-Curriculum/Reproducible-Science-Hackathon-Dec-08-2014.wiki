@@ -9,4 +9,4 @@ Put links to notes from whole-group discussions, breakout groups, etc here
 * Breakouts for Tuesday morning
    * Group 1:
    * Group 2: [Etherpad](https://etherpad.mozilla.org/RI95QSaZvB)
-   * Group 1:
+   * Group 3: [Etherpad](https://etherpad.mozilla.org/oLoI1RJZma)
