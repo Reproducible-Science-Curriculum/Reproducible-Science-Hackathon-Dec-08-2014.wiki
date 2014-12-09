@@ -1,3 +1,7 @@
+- [Using RStudio on Docker](https://github.com/rocker-org/rocker/wiki/Using-the-RStudio-image)
+
+- [R on Docker](https://github.com/rocker-org/rocker/wiki)
+
 # Running on OSX
 
 ```
