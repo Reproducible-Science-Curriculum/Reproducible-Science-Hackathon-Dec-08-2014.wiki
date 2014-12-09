@@ -1,3 +1,4 @@
+```
 # color prompt to include branch information
 function color_my_prompt {
     local __user_and_host="\[\033[01;32m\]\u@\h"
@@ -26,3 +27,4 @@ function color_my_prompt {
 }
 # Tell bash to execute this function just before displaying its prompt.
 PROMPT_COMMAND=color_my_prompt
+```
