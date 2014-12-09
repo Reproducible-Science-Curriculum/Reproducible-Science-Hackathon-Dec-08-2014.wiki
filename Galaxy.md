@@ -1,1 +1,4 @@
 A place to keep notes and links about reproducibility and Galaxy.
+
+- [galaxy-ipython](https://github.com/bgruening/galaxy-ipython)
+- [Galaxy-IPython Demo](http://nbviewer.ipython.org/github/jmchilton/ipython_notebooks/blob/master/cummerbund_galaxy_1.ipynb)
