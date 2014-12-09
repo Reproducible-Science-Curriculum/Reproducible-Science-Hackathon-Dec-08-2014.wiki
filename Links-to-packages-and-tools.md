@@ -16,7 +16,7 @@ Great online tool for learning html/css/javascript.
 
 **Karl's other D3 examples** <https://www.biostat.wisc.edu/~kbroman/D3>
 
-### Darin Londons Docker Containerized Sequence Alignment
+### Darin London's Docker Containerized Sequence Alignment
 
 Using Docker and fig, you can rerun an alignment of Plasmodium raw data against a reference Plasmodium file.
 [docker_bwa_aligner](https://github.com/dmlond/docker_bwa_aligner)
