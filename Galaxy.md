@@ -1,5 +1,3 @@
-A place to keep notes and links about reproducibility and Galaxy.
-
 # Galaxy and IPython
 
 - [galaxy-ipython](https://github.com/bgruening/galaxy-ipython)
@@ -8,4 +6,6 @@ A place to keep notes and links about reproducibility and Galaxy.
 # Galaxy in General
 
 - [Home page](http://galaxyproject.org/)
-- [usegalaxy.org](https://usegalaxy.org/)
+- [usegalaxy.org](https://usegalaxy.org/) - The Galaxy Project's public server
+- [Pan-Galactic Web Search](http://galaxyproject.org/search/web/)
+- [Training with Galaxy](https://wiki.galaxyproject.org/Train)
