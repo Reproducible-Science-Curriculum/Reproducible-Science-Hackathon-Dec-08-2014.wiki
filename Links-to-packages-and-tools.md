@@ -34,6 +34,11 @@ Here is an extension of the above that creates 'agents' that can run as daemons 
 * [What's wrong with make (IMO)](https://github.com/richfitz/maker/blob/master/doc/reproducible_research.md)
 * [Analysis with maker](https://github.com/richfitz/wood_maker), vs [with make](https://github.com/richfitz/wood_maker)
 
+### Organisation
+
+* [Carl Boettiger's template](https://github.com/cboettig/template)
+* [Lesson on project layout](nicercode.github.io/blog/2013-04-05-projects/)
+
 ### Misc other tools
 
 * [ghwiki](https://github.com/richfitz/ghwiki) - very hacky helpers for working with a GitHub wikis to store project outputs.
