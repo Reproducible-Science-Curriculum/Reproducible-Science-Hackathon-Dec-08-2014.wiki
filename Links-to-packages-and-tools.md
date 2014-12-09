@@ -2,6 +2,12 @@ There are a lot of great packages and tools being developed to help with reprodu
 
 ### [D3](http://d3js.org) / Javascript for interactive graphics
 
+Scott Murray's [D3 tutorials](http://alignedleft.com/tutorials/d3) and [book](http://www.amazon.com/exec/obidos/ASIN/1449339735)
+
+[Eloquent Javascript book](http://eloquentjavascript.net/)
+
+[CoffeeScript book](https://pragprog.com/book/tbcoffee/coffeescript)
+
 **JSfiddle**
 Great online tool for learning html/css/javascript.
 <http://jsfiddle.net>
