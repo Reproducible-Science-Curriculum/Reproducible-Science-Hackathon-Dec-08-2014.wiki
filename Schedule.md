@@ -17,7 +17,7 @@ Time           |  Facilitator    | Activity
 
 Time           |  Facilitator    | Activity
 ---------------|-----------------|-------
-9:00-11:30 am  | Ciera | Breakout groups followed by discussion: How would we teach the concepts identified in Day 1? <ul><li>what tools/workflows are already available?</li><li>What are the missing gaps?</li></ul>
+9:00-11:30 am  | Ciera | Breakout groups followed by discussion: How would we teach the [concepts identified in Day 1](https://coggle.it/diagram/548607a4d215ff3b06948849)? <ul><li>what tools/workflows are already available?</li><li>What are the missing gaps?</li></ul>
 11:30-12:00    | Tracy | Pitches for unconference discussions
 12:00-1:30 pm  |  | **Lunch**
 1:30-3:30 pm   | Hilmar | Unconference
