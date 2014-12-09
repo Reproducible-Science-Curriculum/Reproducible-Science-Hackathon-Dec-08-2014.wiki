@@ -6,7 +6,6 @@ There are a lot of great packages and tools being developed to help with reprodu
 Great online tool for learning html/css/javascript.
 <http://jsfiddle.net>
  
-**R/qtlcharts**  
-Software for interactive graphics for quantitative trait locus mapping in experimental crosses; some tools have value more generally.
-Karl Broman  
-<http://kbroman.org/qtlcharts>
+**R/qtlcharts**, Karl Broman, Software for interactive graphics for quantitative trait locus mapping in experimental crosses; some tools have value more generally. <http://kbroman.org/qtlcharts>
+
+**Karl's other D3 examples** <https://www.biostat.wisc.edu/~kbroman/D3>
