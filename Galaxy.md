@@ -1,8 +1,11 @@
 A place to keep notes and links about reproducibility and Galaxy.
 
-= Galaxy and IPython
+# Galaxy and IPython
 
 - [galaxy-ipython](https://github.com/bgruening/galaxy-ipython)
 - [Galaxy-IPython Demo](http://nbviewer.ipython.org/github/jmchilton/ipython_notebooks/blob/master/cummerbund_galaxy_1.ipynb)
 
-= Galaxy in General
+# Galaxy in General
+
+- [Home page](http://galaxyproject.org/)
+- [usegalaxy.org](https://usegalaxy.org/)
