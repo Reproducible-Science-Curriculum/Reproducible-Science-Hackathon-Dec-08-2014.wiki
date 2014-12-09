@@ -15,3 +15,5 @@ Pages:
 [Links to notes](https://github.com/Reproducible-Science-Curriculum/Reproducible-Science-Hackathon-Dec-08-2014/wiki/Links-to-notes-from-meeting)
 
 [Links to lessons](https://github.com/Reproducible-Science-Curriculum/Reproducible-Science-Hackathon-Dec-08-2014/wiki/Links-to-lessons)
+
+[Links to packages and tools](https://github.com/Reproducible-Science-Curriculum/Reproducible-Science-Hackathon-Dec-08-2014/wiki/Links-to-packages-and-tools)
