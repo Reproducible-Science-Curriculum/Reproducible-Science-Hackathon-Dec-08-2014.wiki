@@ -11,3 +11,5 @@ Put links to notes from whole-group discussions, breakout groups, etc here
    * Group 2: [Etherpad](https://etherpad.mozilla.org/RI95QSaZvB)
    * Group 3: [Etherpad](https://etherpad.mozilla.org/oLoI1RJZma)
    * Summary: [Etherpad](https://etherpad.mozilla.org/nSO4SzGefW)
+* Splitting into modules and lessons
+  [Etherpad](https://etherpad.mozilla.org/Vzi1XSNRvx)
