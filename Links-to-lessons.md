@@ -23,3 +23,5 @@ http://kbroman.org/minimal_make/
 Make-like build management, reimagined for R  
 Rich FitzJohn  
 https://github.com/richfitz/maker
+
+## Publish
