@@ -15,3 +15,11 @@ Great online tool for learning html/css/javascript.
 **R/qtlcharts**, Karl Broman, Software for interactive graphics for quantitative trait locus mapping in experimental crosses; some tools have value more generally. <http://kbroman.org/qtlcharts>
 
 **Karl's other D3 examples** <https://www.biostat.wisc.edu/~kbroman/D3>
+
+### Darin Londons Docker Containerized Sequence Alignment
+
+Using Docker and fig, you can rerun an alignment of Plasmodium raw data against a reference Plasmodium file.
+[docker_bwa_aligner](https://github.com/dmlond/docker_bwa_aligner)
+
+Here is an extension of the above that creates 'agents' that can run as daemons listening to a MongoDB for 'Tasks' to run.  It extends the core bwa_aligner images to create new features, and images.
+[mongo_agent_aligner](https://github.com/dmlond/docker_bwa_aligner/tree/master/mongo_agent_aligner)
