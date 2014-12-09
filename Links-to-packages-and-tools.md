@@ -25,6 +25,9 @@ Using Docker and fig, you can rerun an alignment of Plasmodium raw data against 
 Here is an extension of the above that creates 'agents' that can run as daemons listening to a MongoDB for 'Tasks' to run.  It extends the core bwa_aligner images to create new features, and images.
 [mongo_agent_aligner](https://github.com/dmlond/docker_bwa_aligner/tree/master/mongo_agent_aligner)
 
+[fig.sh](http://www.fig.sh)
+[Docker](http://www.docker.com)
+
 ### Maker
 
 * [Repo](https://github.com/richfitz/maker)
