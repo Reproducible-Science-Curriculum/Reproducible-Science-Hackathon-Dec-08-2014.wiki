@@ -28,7 +28,8 @@ Time           |  Facilitator    | Activity
 
 Time              | Activity
 ------------------|---------
-9:00 am - 4:30 pm | Hands-on work on curriculum and gaps
+9:00 am - 9:45    | Mine and Jenny introduce using Docker and Github for teaching
+10:00 am - 4:30 pm | Hands-on work on curriculum and gaps
 4:30 pm - 5:30 pm | Standups/discussion on status of activities
 
 # Day 4 -- Thursday December 11th, 2014
