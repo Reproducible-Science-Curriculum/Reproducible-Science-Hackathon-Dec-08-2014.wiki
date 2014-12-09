@@ -10,3 +10,4 @@ Put links to notes from whole-group discussions, breakout groups, etc here
    * Group 1: [Etherpad](https://etherpad.mozilla.org/RsVqAuHbxM)
    * Group 2: [Etherpad](https://etherpad.mozilla.org/RI95QSaZvB)
    * Group 3: [Etherpad](https://etherpad.mozilla.org/oLoI1RJZma)
+   * Summary: [Etherpad](https://etherpad.mozilla.org/nSO4SzGefW)
