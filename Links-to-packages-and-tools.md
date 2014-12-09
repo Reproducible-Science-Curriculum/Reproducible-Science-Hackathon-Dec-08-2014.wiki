@@ -6,7 +6,7 @@ Scott Murray's [D3 tutorials](http://alignedleft.com/tutorials/d3) and [book](ht
 
 [Eloquent Javascript book](http://eloquentjavascript.net/)
 
-[CoffeeScript book](https://pragprog.com/book/tbcoffee/coffeescript)
+[CoffeeScript book](https://pragprog.com/book/tbcoffee2/coffeescript)
 
 **JSfiddle**
 Great online tool for learning html/css/javascript.
