@@ -42,3 +42,4 @@ Here is an extension of the above that creates 'agents' that can run as daemons 
 ### Misc other tools
 
 * [ghwiki](https://github.com/richfitz/ghwiki) - very hacky helpers for working with a GitHub wikis to store project outputs.
+* [Notes](http://stat545-ubc.github.io/bit004_stat545-use-of-github.html) from Jenny Bryan on the use of GitHub in a graduate course on data analysis, [STAT 545](http://stat545-ubc.github.io) at UBC
