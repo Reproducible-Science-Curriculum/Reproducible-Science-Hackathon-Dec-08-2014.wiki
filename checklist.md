@@ -1,1 +1,1 @@
-# Checklist Questions to stimulate thought about a Projet's Reproducibility
+# Checklist Questions to stimulate thought about a Project's Reproducibility
