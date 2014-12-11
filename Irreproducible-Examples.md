@@ -8,7 +8,7 @@ Notes on examples of irreproducible research that has caused significant issues.
    * The authors have indicated that the raw data for Figures 3, 5 and 6 are not available to allow for a full evaluation of the concerns noted.
 * [Retraction Watch Archive for the ‘erroneous data’ Category](http://retractionwatch.com/category/erroneous-data/)
   * [Diabetes researchers retract, correct and republish study on mortality rates](http://retractionwatch.com/2014/08/22/diabetes-researchers-retract-correct-and-republish-study-on-mortality-rates/) - maybe an example of how things can be fixed.
-  * [Bad spreadsheet merge kills depression paper, quick fix resurrects it](http://retractionwatch.com/2014/07/01/bad-spreadsheet-merge-kills-depression-paper-quick-fix-resurrects-it/)
+  * [Bad spreadsheet merge kills depression paper, quick fix resurrects it].(http://retractionwatch.com/2014/07/01/bad-spreadsheet-merge-kills-depression-paper-quick-fix-resurrects-it/)    Fix appears to invert the conclusion.
 * [Retraction Watch Archive for the ‘unreliable findings’ Category](http://retractionwatch.com/category/unreliable-findings/)
 * [Retraction Watch Archive for the ‘investigator error’ Category](http://retractionwatch.com/category/investigator-error/)
 * [Retraction Watch Archive for the ‘studies about retractions’ Category](http://retractionwatch.com/category/studies-about-retractions/)
