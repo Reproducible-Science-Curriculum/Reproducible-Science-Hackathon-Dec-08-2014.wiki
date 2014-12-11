@@ -10,6 +10,8 @@ Notes on examples of irreproducible research that has caused significant issues.
   * "no primary data can be located, and no evidence has been found that the study described in the article was conducted"
 * [Doing the right thing: Psychology researchers retract after realizing data “were not analyzed properly”](http://retractionwatch.com/2013/05/22/doing-the-right-thing-psychology-researchers-retract-after-realizing-data-were-not-analyzed-properly/)
   * "The errors were detected when other lab members reanalyzed the data for another purpose. At that point, it turned out that the original data analyses by the first author included several operations which are hard to replicate and which do not fit fully with the methods as agreed upon with the co-authors and as described in the paper."
+* [Seizure study retracted after authors realize data got “terribly mixed”](http://retractionwatch.com/2013/02/01/seizure-study-retracted-after-authors-realize-data-got-terribly-mixed/)
+
 * [Retraction Watch Archive for the ‘erroneous data’ Category](http://retractionwatch.com/category/erroneous-data/)
   * [Diabetes researchers retract, correct and republish study on mortality rates](http://retractionwatch.com/2014/08/22/diabetes-researchers-retract-correct-and-republish-study-on-mortality-rates/) - maybe an example of how things can be fixed.
   * [Bad spreadsheet merge kills depression paper, quick fix resurrects it](http://retractionwatch.com/2014/07/01/bad-spreadsheet-merge-kills-depression-paper-quick-fix-resurrects-it/)    Fix appears to invert the conclusion.
