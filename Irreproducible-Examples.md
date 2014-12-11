@@ -9,3 +9,4 @@ Notes on examples of irreproducible research that has caused significant issues.
 * [Retraction Watch Archive for the ‘erroneous data’ Category](http://retractionwatch.com/category/erroneous-data/)
 * [Retraction Watch Archive for the ‘unreliable findings’ Category](http://retractionwatch.com/category/unreliable-findings/)
 * [Retraction Watch Archive for the ‘investigator error’ Category](http://retractionwatch.com/category/investigator-error/)
+* [Retraction Watch Archive for the ‘studies about retractions’ Category](http://retractionwatch.com/category/studies-about-retractions/)
