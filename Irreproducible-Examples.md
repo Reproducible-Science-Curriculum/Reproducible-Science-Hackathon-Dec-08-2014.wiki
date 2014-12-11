@@ -7,3 +7,4 @@ Notes on examples of irreproducible research that has caused significant issues.
 * [Retraction Watch Data questions prompt retraction of PLOS ONE cardiovascular paper](http://retractionwatch.com/2014/09/25/data-questions-prompt-retraction-of-plos-one-cardiovascular-paper/)
    * The authors have indicated that the raw data for Figures 3, 5 and 6 are not available to allow for a full evaluation of the concerns noted.
 * [Retraction Watch Archive for the ‘erroneous data’ Category](http://retractionwatch.com/category/erroneous-data/)
+* [Retraction Watch Archive for the ‘unreliable findings’ Category](http://retractionwatch.com/category/unreliable-findings/)
