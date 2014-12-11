@@ -17,13 +17,16 @@ Notes on examples of irreproducible research that has caused significant issues.
 * [Retraction Watch Archive for the ‘investigator error’ Category](http://retractionwatch.com/category/investigator-error/)
 * [Retraction Watch Archive for the ‘studies about retractions’ Category](http://retractionwatch.com/category/studies-about-retractions/)
 
+* [“Extensive” errors force retraction of lymphoma radiation paper](http://retractionwatch.com/2013/01/14/extensive-errors-force-retraction-of-lymphoma-radiation-paper/)
+  * "They could not rerun and correct the analyses because the raw data was held elsewhere and there was no funding to pay for a statistician anyway."
+
 Related to poor software installation:
 * [Does “the computer ate my homework” explain retraction of higher ed paper?](http://retractionwatch.com/2013/01/11/does-the-computer-ate-my-homework-explain-retraction-of-higher-ed-paper/)
   * "the author discovered that there were installation errors with the software used to run the factor analysis in the paper."
 
-
-* [“Extensive” errors force retraction of lymphoma radiation paper](http://retractionwatch.com/2013/01/14/extensive-errors-force-retraction-of-lymphoma-radiation-paper/)
-  * "They could not rerun and correct the analyses because the raw data was held elsewhere and there was no funding to pay for a statistician anyway."
+Related to software upgrade:
+* [Two detailed retraction notices correct the cardiology record](http://retractionwatch.com/2013/11/06/two-detailed-retraction-notices-correct-the-cardiology-record/)
+  * "Excel software was used to calculate the p-values. On recalculation using a newer version of the programme, the values are coming back different: Prevalence of MVO comparing adenosine to non-adenosine is now 0.15, therefore non-significant. Also the P-value for the mass of MVO in adenosine versus non-adenosine is 0.34, again non-significant."
 
 Examples of retractions that are made possible by good reproducibility and retention practices
 * [mBio retracts anthrax paper whose authors say they misinterpreted findings](http://retractionwatch.com/2013/11/15/mbio-retracts-anthrax-paper-whose-authors-say-they-misinterpreted-findings/)
