@@ -14,3 +14,9 @@ Notes on examples of irreproducible research that has caused significant issues.
 * [Retraction Watch Archive for the ‘unreliable findings’ Category](http://retractionwatch.com/category/unreliable-findings/)
 * [Retraction Watch Archive for the ‘investigator error’ Category](http://retractionwatch.com/category/investigator-error/)
 * [Retraction Watch Archive for the ‘studies about retractions’ Category](http://retractionwatch.com/category/studies-about-retractions/)
+
+* [“Extensive” errors force retraction of lymphoma radiation paper](http://retractionwatch.com/2013/01/14/extensive-errors-force-retraction-of-lymphoma-radiation-paper/)
+  * "They could not rerun and correct the analyses because the raw data was held elsewhere and there was no funding to pay for a statistician anyway."
+
+Examples of retractions that are made possible by good reproducibility and retention practices
+* [mBio retracts anthrax paper whose authors say they misinterpreted findings](http://retractionwatch.com/2013/11/15/mbio-retracts-anthrax-paper-whose-authors-say-they-misinterpreted-findings/)
