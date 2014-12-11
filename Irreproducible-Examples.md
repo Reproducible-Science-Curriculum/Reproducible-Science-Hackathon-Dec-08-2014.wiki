@@ -8,3 +8,4 @@ Notes on examples of irreproducible research that has caused significant issues.
    * The authors have indicated that the raw data for Figures 3, 5 and 6 are not available to allow for a full evaluation of the concerns noted.
 * [Retraction Watch Archive for the ‘erroneous data’ Category](http://retractionwatch.com/category/erroneous-data/)
 * [Retraction Watch Archive for the ‘unreliable findings’ Category](http://retractionwatch.com/category/unreliable-findings/)
+* [Retraction Watch Archive for the ‘investigator error’ Category](http://retractionwatch.com/category/investigator-error/)
