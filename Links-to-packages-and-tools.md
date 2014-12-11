@@ -38,6 +38,8 @@ Here is an extension of the above that creates 'agents' that can run as daemons 
 - Instead of AppleScript, one can also use JavaScript. [Here's an example](http://datadrivensecurity.info/blog/posts/2014/Nov/os-x-yosemite-r-apps/)
 - [Platypus](http://www.sveinbjorn.org/platypus) \[[github](https://github.com/sveinbjornt/Platypus)\] is more comprehensive than the above; includes the ability to make an installer.
 
+- [AppJS](http://appjs.com/) uses [Node.JS](http://nodejs.org/download/).
+
 ### Maker
 
 * [Repo](https://github.com/richfitz/maker)
