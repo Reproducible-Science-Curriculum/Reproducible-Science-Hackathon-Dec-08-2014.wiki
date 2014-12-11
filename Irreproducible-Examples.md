@@ -6,6 +6,8 @@ Notes on examples of irreproducible research that has caused significant issues.
    * "The investigation was severely hindered by the near total unavailability of raw data files and statistical output files for the seven papers under study."
 * [Retraction Watch Data questions prompt retraction of PLOS ONE cardiovascular paper](http://retractionwatch.com/2014/09/25/data-questions-prompt-retraction-of-plos-one-cardiovascular-paper/)
    * The authors have indicated that the raw data for Figures 3, 5 and 6 are not available to allow for a full evaluation of the concerns noted.
+* [MS paper second to fall following University of Queensland investigation](http://retractionwatch.com/2014/04/04/ms-paper-second-to-fall-following-university-of-queensland-investigation/)
+  * "no primary data can be located, and no evidence has been found that the study described in the article was conducted"
 * [Retraction Watch Archive for the ‘erroneous data’ Category](http://retractionwatch.com/category/erroneous-data/)
   * [Diabetes researchers retract, correct and republish study on mortality rates](http://retractionwatch.com/2014/08/22/diabetes-researchers-retract-correct-and-republish-study-on-mortality-rates/) - maybe an example of how things can be fixed.
   * [Bad spreadsheet merge kills depression paper, quick fix resurrects it](http://retractionwatch.com/2014/07/01/bad-spreadsheet-merge-kills-depression-paper-quick-fix-resurrects-it/)    Fix appears to invert the conclusion.
@@ -15,8 +17,14 @@ Notes on examples of irreproducible research that has caused significant issues.
 * [Retraction Watch Archive for the ‘investigator error’ Category](http://retractionwatch.com/category/investigator-error/)
 * [Retraction Watch Archive for the ‘studies about retractions’ Category](http://retractionwatch.com/category/studies-about-retractions/)
 
+Related to poor software installation:
+* [Does “the computer ate my homework” explain retraction of higher ed paper?](http://retractionwatch.com/2013/01/11/does-the-computer-ate-my-homework-explain-retraction-of-higher-ed-paper/)
+  * "the author discovered that there were installation errors with the software used to run the factor analysis in the paper."
+
+
 * [“Extensive” errors force retraction of lymphoma radiation paper](http://retractionwatch.com/2013/01/14/extensive-errors-force-retraction-of-lymphoma-radiation-paper/)
   * "They could not rerun and correct the analyses because the raw data was held elsewhere and there was no funding to pay for a statistician anyway."
 
 Examples of retractions that are made possible by good reproducibility and retention practices
 * [mBio retracts anthrax paper whose authors say they misinterpreted findings](http://retractionwatch.com/2013/11/15/mbio-retracts-anthrax-paper-whose-authors-say-they-misinterpreted-findings/)
+* [Authors retract PNAS brain genetics paper for statistical issues](http://retractionwatch.com/2014/09/05/authors-retract-pnas-brain-genetics-paper-for-statistical-issues/)
