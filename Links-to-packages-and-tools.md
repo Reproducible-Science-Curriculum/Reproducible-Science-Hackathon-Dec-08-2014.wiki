@@ -35,6 +35,8 @@ Here is an extension of the above that creates 'agents' that can run as daemons 
   (Based on [this script](https://gist.github.com/mathiasbynens/674099).)
 - Also AppleScript:
   [Example shell command called from AppleScript](https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptX/Concepts/work_with_as.html); you can save any AppleScript as an app.
+- Instead of AppleScript, one can also use JavaScript. [Here's an example](http://datadrivensecurity.info/blog/posts/2014/Nov/os-x-yosemite-r-apps/)
+- [Platypus](http://www.sveinbjorn.org/platypus) \[[github](https://github.com/sveinbjornt/Platypus)\] is more comprehensive than the above; includes the ability to make an installer.
 
 ### Maker
 
