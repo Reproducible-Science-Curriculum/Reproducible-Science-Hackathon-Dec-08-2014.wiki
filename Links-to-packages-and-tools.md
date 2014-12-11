@@ -28,6 +28,14 @@ Here is an extension of the above that creates 'agents' that can run as daemons 
 [fig.sh](http://www.fig.sh)
 [Docker](http://www.docker.com)
 
+### Ideas for wrapping command-line docker commands as Mac OSX App
+
+- [Appify UI](https://github.com/subtleGradient/Appify-UI) - 
+  "Create Mac apps. Use HTML5 for the UI. Script it with anything. Can not possibly be simpler."
+  (Based on [this script](https://gist.github.com/mathiasbynens/674099).)
+- You can also just use AppleScript, "but I swear that language is uglier than PHP" (anonymous).
+  [Example shell command called from AppleScript](https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptX/Concepts/work_with_as.html); you can save any AppleScript as an app.
+
 ### Maker
 
 * [Repo](https://github.com/richfitz/maker)
