@@ -1,5 +1,7 @@
 Put links to notes from whole-group discussions, breakout groups, etc here
 
+**Warning! Entering etherpad proliferation hell**
+
 * [Workshop Etherpad](https://etherpad.mozilla.org/trvtcWYAax)
 * Breakouts for Monday afternoon: "What concepts should we teach?"
     * Group 1: [Google Docs](https://docs.google.com/document/d/19mR95NzFvMcQDM2rZshr7Nq3dLbVLZ8uNGhjivAuLAM/edit?usp=sharing)
