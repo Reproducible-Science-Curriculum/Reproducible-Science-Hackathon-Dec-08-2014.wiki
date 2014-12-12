@@ -24,8 +24,5 @@ Put links to notes from whole-group discussions, breakout groups, etc here
   * [another set of summary notes on themes](https://etherpad.mozilla.org/mAjcMp39jD)
   * [org / process doc 2](https://etherpad.mozilla.org/JLbjjDoOyf)
 * [slack](https://rrhack.slack.com)
-* Subgroup on publishing
-   * [Mindmap](https://coggle.it/diagram/54886415722e095e0afe1483/cf820400498b00a186bf9ca6e437e5f26476c4ee981c9131d1cd8a9a07a71b08)
-* Subgroup on datasets
-   * [Etherpad](https://etherpad.mozilla.org/UvrFGuapYO)
+* [publication mindmap](https://coggle.it/diagram/54886415722e095e0afe1483/cf820400498b00a186bf9ca6e437e5f26476c4ee981c9131d1cd8a9a07a71b08)
 * [Summary from final day](https://github.com/Reproducible-Science-Curriculum/Reproducible-Science-Hackathon-Dec-08-2014/wiki/Summary-session-notes)
