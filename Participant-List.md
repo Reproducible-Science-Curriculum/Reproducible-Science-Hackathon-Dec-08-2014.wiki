@@ -21,6 +21,6 @@ Here is the (most excellent!) list of participants. Folks are making introductio
 * Kristina Riemer: Utah State University
 * Pat Schloss: University of Michigan
 * Courtney Soderberg: Center for Open Science
-* Tracy Teal: University of Michigan
+* Tracy Teal: Michigan State
 * Naupaka Zimmerman: University of Arizona
 
