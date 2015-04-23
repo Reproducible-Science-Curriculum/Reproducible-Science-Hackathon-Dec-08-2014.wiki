@@ -1,3 +1,5 @@
+This has been moved to https://github.com/Reproducible-Science-Curriculum/rr-intro/blob/master/checklist.md
+
 # Checklist Questions to stimulate thought about a Project's Reproducibility
 
 The following checklist serves as a tool to help you think about the reproducibility of your data analysis. Many of the questions can be thought of as having a yes/no answer. A better approach would be to see the questions as being open ended with the real question being, "What can I do to improve the status of my project on this bullet point?". With that in mind, you'll never get 100% of the bullets right for your project, but you'll always be improving.
