@@ -6,7 +6,6 @@ Here is the (most excellent!) list of participants. Folks are making introductio
 * Mine Cetinkaya-Rundel: Duke University
 * Dave Clements: Johns Hopkins University, Galaxy Project
 * Karen Cranston: NESCent
-* Ian Dworkin: Michigan State University 
 * Rich FitzJohn: Macquarie University
 * Kimberly Gilbert: University of British Columbia
 * Rayna Harris: The University of Texas at Austin
