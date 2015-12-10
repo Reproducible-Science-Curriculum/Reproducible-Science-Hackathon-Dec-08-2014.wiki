@@ -1,3 +1,7 @@
+This page is deprecated. See the [current lesson template](https://github.com/Reproducible-Science-Curriculum/workshop-planning/blob/master/moduleTemplate.md)
+
+---
+
 The lessons developed for the Reproducible Science Curriculum will follow the template used by Software and Data Carpentry lessons.
 
 At this stage, we haven't decided if we will use similar suite of tools for rendering the lessons but the overall organization of the lesson makes them easy to adapt to different teaching contexts, and by writing the lessons in markdown we will be able to generate easily different kind of outputs as needed.
